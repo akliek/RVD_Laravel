@@ -1,0 +1,40 @@
+// Lab 6: minimal CSS reset compiled by Vite through the Sass compiler.
+// It lives in its own cascade layer, so it can never override the Tailwind /
+// daisyUI utility classes that the Blade layout loads from the CDN.
+$font-stack: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+@layer reset {
+    :root {
+        // marker used to check in DevTools that the reset has been applied
+        --reset-loaded: 1;
+    }
+
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: $font-stack;
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    img,
+    picture,
+    video,
+    svg {
+        display: block;
+        max-width: 100%;
+    }
+
+    input,
+    button,
+    textarea,
+    select {
+        font: inherit;
+    }
+}

@@ -1,0 +1,8 @@
+/*
+ * Lab 6: the Tailwind plugin is disabled in vite.config.ts, so nothing would
+ * process "@import 'tailwindcss'" any more. The original Tailwind version of
+ * this file is kept in resources/css/app.tailwind.css.
+ */
+a {
+    text-underline-offset: 0.2em;
+}
